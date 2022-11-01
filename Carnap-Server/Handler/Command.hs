@@ -82,5 +82,5 @@ packageNewRule :: SavedRule -> ([Char], SomeRule)
 packageNewRule (SavedRule dr n _ _) = (unpack n, dr)
 
 afterInsert :: Monad m => Maybe a -> m Value
-afterInsert (Just _) = returnJson ("submitted!" :: String)
-afterInsert Nothing = returnJson ("It appears you've already successfully submitted this problem." :: String)
+afterInsert (Just _) = returnJson ("Enviado!" :: String)
+afterInsert Nothing = returnJson ("Aparentemente, você já enviou este exercício." :: String)

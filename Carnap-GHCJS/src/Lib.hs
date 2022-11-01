@@ -445,7 +445,7 @@ trySubmit w problemType opts ident problemData correct =
                                                     (M.lookup "late-credit" opts >>= readMaybe) 
                                                     key
                                            ) 
-                                           (loginCheck $ (alert $ "Submitted Exercise " ++ ident) >> setStatus w (castToElement t) Submitted)
+                                           (loginCheck $ (alert $ "Exercício enviado " ++ ident) >> setStatus w (castToElement t) Submitted)
                                            errorPopup
 
 ------------------
